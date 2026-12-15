@@ -4,12 +4,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f5f4ed">
-    <meta name="description" content="The portfolio and project home of BuildWithLeverage.">
-    <title>BuildWithLeverage — Make good work go further</title>
+    <meta name="description" content="Kam King works across cybersecurity, AI assurance, and government operations. Explore her portfolio and interactive assurance simulations.">
+    <title>Kam King — BuildWithLeverage</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script defer src="cases.js"></script>
+    <script defer src="app.js"></script>
   </head>
   <body>
     <header class="site-header">
@@ -18,92 +21,321 @@
         <span>BuildWithLeverage</span>
       </a>
       <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#the-lab">The Lab</a>
         <a href="#about">About</a>
-        <a href="#focus">Focus</a>
-        <a class="nav-cta" href="https://github.com/BuildWithLeverage">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="resume.html">Resume <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
     <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero intro-hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Ideas into useful things</p>
+          <p class="eyebrow"><span class="status-dot"></span> Kam King <span class="eyebrow-divider">/</span> Cybersecurity &amp; AI assurance</p>
           <h1 id="hero-title">Make good work<br>go <span>further.</span></h1>
-          <p class="hero-intro">BuildWithLeverage is a home for practical tools, thoughtful experiments, and digital projects built to create more room for what matters.</p>
+          <p class="hero-intro">I’m Kam. I test what AI systems can access, trace where controls fail, and help teams decide what’s safe to ship.</p>
+          <p class="hero-context">Cybersecurity · AI assurance · Government operations · Business</p>
           <div class="hero-actions">
-            <a class="button button-dark" href="https://github.com/BuildWithLeverage">Explore the work <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#about">A little about this space <span aria-hidden="true">↓</span></a>
+            <a class="button button-dark" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="resume.html">View résumé <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="hero-art" role="img" aria-label="Abstract illustration of connected blocks, representing leverage">
-          <div class="art-label">SMALL INPUT<br>BIG MOMENTUM</div>
-          <div class="art-grid" aria-hidden="true">
-            <span class="tile tile-one"></span>
-            <span class="tile tile-two"></span>
-            <span class="tile tile-three"></span>
-            <span class="tile tile-four"></span>
-            <span class="tile tile-five"></span>
-            <span class="tile tile-six"></span>
-            <span class="tile tile-seven"></span>
-            <span class="tile tile-eight"></span>
-            <span class="tile tile-nine"></span>
+        <div class="hero-visual">
+          <div class="hero-art" role="img" aria-label="Abstract geometric composition with connected colored blocks">
+            <div class="art-label">SMALL INPUT.<br>BIG MOMENTUM.</div>
+            <div class="art-grid" aria-hidden="true">
+              <span class="tile tile-one"></span><span class="tile tile-two"></span><span class="tile tile-three"></span>
+              <span class="tile tile-four"></span><span class="tile tile-five"></span><span class="tile tile-six"></span>
+              <span class="tile tile-seven"></span><span class="tile tile-eight"></span><span class="tile tile-nine"></span>
+            </div>
+            <span class="art-orbit orbit-one" aria-hidden="true"></span>
+            <span class="art-orbit orbit-two" aria-hidden="true"></span>
+            <span class="art-caption">Build with intention. <span aria-hidden="true">↗</span></span>
           </div>
-          <span class="art-orbit orbit-one" aria-hidden="true"></span>
-          <span class="art-orbit orbit-two" aria-hidden="true"></span>
-          <span class="art-caption">Build with intention. <span>↗</span></span>
+          <aside class="availability">
+            <p class="eyebrow"><span class="status-dot"></span> Open to opportunities</p>
+            <p>Orlando, Florida <span aria-hidden="true">/</span> Remote across the U.S.</p>
+            <a href="mailto:143@kamking.com">143@kamking.com <span aria-hidden="true">↗</span></a>
+          </aside>
         </div>
-        <div class="hero-index"><span>01</span><span class="index-rule"></span><span>PORTFOLIO / 2026</span></div>
+      </section>
+      <div class="hero-index"><span>PORTFOLIO</span><span class="index-rule"></span><span>CYBERSECURITY / AI ASSURANCE</span></div>
+
+      <section class="credibility-strip" aria-label="Background at a glance">
+        <p><span>7 years</span> State-agency operations</p>
+        <p><span>AI quality</span> Reviewer experience</p>
+        <p><span>MBA + BS</span> Business and cybersecurity</p>
+        <p><span>BuildWithLeverage</span> Practical work, built with intention</p>
       </section>
 
-      <section class="about section-wrap" id="about" aria-labelledby="about-title">
-        <p class="eyebrow section-kicker">01 / The idea</p>
+      <section class="about section-wrap numbered-section" id="idea" aria-labelledby="idea-title">
+        <p class="eyebrow section-kicker">01 / The Idea</p>
         <div class="about-content">
-          <h2 id="about-title">Less busywork.<br><span>More possibility.</span></h2>
+          <h2 id="idea-title">Make the work<br><span>work better.</span></h2>
           <div class="about-copy">
-            <p>This is the project home for BuildWithLeverage: a growing collection of work exploring how clear thinking and useful technology can help people do more with less.</p>
-            <p>The goal is simple: make things that are thoughtful, practical, and worth using.</p>
+            <p>BuildWithLeverage is where cybersecurity, AI assurance, and operational problem-solving meet. The focus is practical: understand the workflow, examine the evidence, and find a responsible way forward.</p>
+            <p>Small input. Big momentum. Build with intention.</p>
           </div>
         </div>
       </section>
 
-      <section class="focus section-wrap" id="focus" aria-labelledby="focus-title">
+      <section class="focus section-wrap numbered-section" id="expertise" aria-labelledby="expertise-title">
         <div class="focus-heading">
           <div>
-            <p class="eyebrow section-kicker">02 / Areas of focus</p>
-            <h2 id="focus-title">Where ideas<br>take shape.</h2>
+            <p class="eyebrow section-kicker">02 / Areas of Focus</p>
+            <h2 id="expertise-title">Where the<br>work takes shape.</h2>
           </div>
-          <p class="focus-note">A few directions this work can take. The best projects often sit between them.</p>
+          <p class="focus-note">A cross-disciplinary practice grounded in hands-on projects, coursework, and operations experience.</p>
         </div>
-        <div class="focus-grid">
+        <div class="focus-grid expertise-grid">
           <article class="focus-card">
             <span class="card-number">01</span>
             <div class="card-icon icon-tool" aria-hidden="true"><span></span><span></span><span></span></div>
-            <h3>Useful tools</h3>
-            <p>Small, focused software that makes everyday work easier.</p>
+            <h3>AI security &amp; assurance</h3>
+            <p>Agent permissions, application controls, model scope, and evidence-informed release decisions.</p>
             <span class="card-arrow" aria-hidden="true">↗</span>
           </article>
           <article class="focus-card">
             <span class="card-number">02</span>
             <div class="card-icon icon-flow" aria-hidden="true"><span></span><span></span><span></span></div>
-            <h3>Better systems</h3>
-            <p>Thoughtful workflows that turn repeated effort into momentum.</p>
+            <h3>Security assessment &amp; GRC</h3>
+            <p>Risk assessment, control mapping, vulnerability analysis, and governance coursework.</p>
             <span class="card-arrow" aria-hidden="true">↗</span>
           </article>
           <article class="focus-card">
             <span class="card-number">03</span>
             <div class="card-icon icon-idea" aria-hidden="true"><span></span><span></span></div>
-            <h3>New ideas</h3>
-            <p>Experiments and notes on making technology work for people.</p>
+            <h3>Incident response</h3>
+            <p>Correlating host and network evidence in a simulated healthcare ransomware investigation.</p>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="focus-card">
+            <span class="card-number">04</span>
+            <div class="card-icon icon-flow" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h3>Security automation</h3>
+            <p>Python workflows for service checks, affected-device identification, notifications, and ticket creation.</p>
             <span class="card-arrow" aria-hidden="true">↗</span>
           </article>
         </div>
       </section>
 
-      <section class="outro">
-        <p class="eyebrow">Have something in mind?</p>
-        <h2>Let's make it<br><span>go further.</span></h2>
-        <a class="button button-light" href="https://github.com/BuildWithLeverage">Find me on GitHub <span aria-hidden="true">↗</span></a>
-        <div class="outro-shape" aria-hidden="true"><span></span><span></span><span></span></div>
+      <section class="work-section section-wrap numbered-section" id="work" aria-labelledby="work-title">
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow section-kicker">03 / Selected Work</p>
+            <h2 id="work-title">Seven decisions<br>under review.</h2>
+          </div>
+          <p>Illustrative AI assurance simulations. Open a case to explore its decision aid; scenario findings are not client engagements or production audits.</p>
+        </div>
+        <div class="project-grid">
+          <a class="project-card" href="#tool-22">
+            <div class="project-cover cover-lime">
+              <svg viewBox="0 0 360 200" aria-hidden="true" focusable="false"><rect width="360" height="200" fill="#c7f36a"/><path d="M56 146 150 52l65 65 39-39 51 51" fill="none" stroke="#171a17" stroke-width="2"/><rect x="125" y="46" width="50" height="50" fill="#f4784e"/><circle cx="254" cy="79" r="26" fill="#f5f4ed"/><path d="M254 52v54m-27-27h54" stroke="#171a17" stroke-width="2"/></svg>
+              <span class="cover-label">CASE 22 / SIMULATION</span>
+              <span class="cover-mark" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow project-role">AI security engineer</p>
+            <h3>Agent permission review</h3>
+            <p>The written refund limit and service permissions diverge. Examine authority, tenant boundaries, and revocation.</p>
+            <span class="project-link">Open case 22 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="project-card" href="#tool-10">
+            <div class="project-cover cover-dark">
+              <svg viewBox="0 0 360 200" aria-hidden="true" focusable="false"><rect width="360" height="200" fill="#171a17"/><path d="M43 149h270M54 132l57-27 53 13 47-57 46 37 50-56" fill="none" stroke="#c7f36a" stroke-width="3"/><circle cx="111" cy="105" r="7" fill="#f4784e"/><circle cx="211" cy="61" r="7" fill="#f2bf4a"/><circle cx="300" cy="42" r="7" fill="#8794ab"/><path d="M53 51h60m-60 12h35" stroke="#f5f4ed" stroke-width="2" opacity=".8"/></svg>
+              <span class="cover-label">CASE 10 / SIMULATION</span>
+              <span class="cover-mark" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow project-role">Model risk analyst</p>
+            <h3>Drift calculator</h3>
+            <p>Compare baseline and current false-flag rates, then investigate the upstream fax-OCR input pipeline.</p>
+            <span class="project-link">Open case 10 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="project-card" href="#tool-20">
+            <div class="project-cover cover-coral">
+              <svg viewBox="0 0 360 200" aria-hidden="true" focusable="false"><rect width="360" height="200" fill="#f4784e"/><circle cx="177" cy="98" r="62" fill="none" stroke="#171a17" stroke-width="2"/><circle cx="177" cy="98" r="40" fill="none" stroke="#171a17" stroke-width="2"/><path d="m177 36 20 62-20 62-20-62z" fill="#c7f36a" stroke="#171a17" stroke-width="2"/><circle cx="177" cy="98" r="7" fill="#171a17"/><path d="M48 154h67M248 46h62" stroke="#f5f4ed" stroke-width="4"/></svg>
+              <span class="cover-label">CASE 20 / SIMULATION</span>
+              <span class="cover-mark" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow project-role">AI assurance analyst</p>
+            <h3>Agent test scorecard</h3>
+            <p>Review an agent test result by impact; a high pass rate does not erase a critical authorization failure.</p>
+            <span class="project-link">Open case 20 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="project-card" href="#tool-6">
+            <div class="project-cover cover-blue">
+              <svg viewBox="0 0 360 200" aria-hidden="true" focusable="false"><rect width="360" height="200" fill="#8794ab"/><path d="M69 56h68v40H69zm91 0h68v40h-68zm91 0h42v40h-42zM101 117h68v39h-68zm91 0h68v39h-68z" fill="#f5f4ed" stroke="#171a17" stroke-width="2"/><path d="m137 77 23 0m68 0h23m-57 40V98m-36 39h20" stroke="#171a17" stroke-width="2"/><circle cx="284" cy="136" r="15" fill="#c7f36a" stroke="#171a17" stroke-width="2"/></svg>
+              <span class="cover-label">CASE 06 / SIMULATION</span>
+              <span class="cover-mark" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow project-role">Control assessor</p>
+            <h3>CI/CD control coverage</h3>
+            <p>Check whether release evidence covers fairness, data lineage, and drift alongside availability.</p>
+            <span class="project-link">Open case 6 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="project-card" href="#tool-3">
+            <div class="project-cover cover-yellow">
+              <svg viewBox="0 0 360 200" aria-hidden="true" focusable="false"><rect width="360" height="200" fill="#f2bf4a"/><rect x="62" y="40" width="108" height="124" rx="2" fill="#f5f4ed" stroke="#171a17" stroke-width="2"/><path d="M82 69h68m-68 20h68m-68 20h49m-49 20h57" stroke="#171a17" stroke-width="3"/><circle cx="235" cy="95" r="42" fill="#c7f36a" stroke="#171a17" stroke-width="2"/><path d="m216 95 14 14 27-31" fill="none" stroke="#171a17" stroke-width="4"/><path d="M191 151h87" stroke="#171a17" stroke-width="2"/></svg>
+              <span class="cover-label">CASE 03 / SIMULATION</span>
+              <span class="cover-mark" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow project-role">Vendor risk analyst</p>
+            <h3>Vendor evidence review</h3>
+            <p>Compare claims about retention and SOC 2 with contract terms and tenant-separation evidence.</p>
+            <span class="project-link">Open case 3 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="project-card" href="#tool-17">
+            <div class="project-cover cover-olive">
+              <svg viewBox="0 0 360 200" aria-hidden="true" focusable="false"><rect width="360" height="200" fill="#82945a"/><path d="M77 46h110v112H77z" fill="#f5f4ed" stroke="#171a17" stroke-width="2"/><path d="M100 75h62m-62 19h62m-62 19h34" stroke="#171a17" stroke-width="3"/><path d="m234 83 21 21 42-49" fill="none" stroke="#c7f36a" stroke-width="9"/><circle cx="251" cy="101" r="49" fill="none" stroke="#171a17" stroke-width="2"/></svg>
+              <span class="cover-label">CASE 17 / SIMULATION</span>
+              <span class="cover-mark" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow project-role">Release reviewer</p>
+            <h3>Admissions launch gate</h3>
+            <p>Weigh time saved against failed document tests and missing data terms before a launch decision.</p>
+            <span class="project-link">Open case 17 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="project-card" href="#tool-23">
+            <div class="project-cover cover-paper">
+              <svg viewBox="0 0 360 200" aria-hidden="true" focusable="false"><rect width="360" height="200" fill="#f5f4ed"/><path d="M57 53h246M57 99h246M57 145h246" stroke="#d9d9cf" stroke-width="2"/><circle cx="105" cy="53" r="12" fill="#c7f36a" stroke="#171a17" stroke-width="2"/><circle cx="205" cy="99" r="12" fill="#f4784e" stroke="#171a17" stroke-width="2"/><circle cx="275" cy="145" r="12" fill="#8794ab" stroke="#171a17" stroke-width="2"/><path d="M105 65v23m100 23v22m70-22v22" stroke="#171a17" stroke-width="2" stroke-dasharray="4 5"/></svg>
+              <span class="cover-label">CASE 23 / SIMULATION</span>
+              <span class="cover-mark" aria-hidden="true">↗</span>
+            </div>
+            <p class="eyebrow project-role">AI governance analyst</p>
+            <h3>Audit closure register</h3>
+            <p>Trace a signed policy into impact reviews and monitoring records; identify gaps in operating evidence.</p>
+            <span class="project-link">Open case 23 <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="work-key" aria-label="Work type distinctions">
+          <span><b>SIMULATIONS</b> Featured cases</span>
+          <span><b>ACADEMIC PROJECTS</b> Coursework, labeled in section 05</span>
+          <span><b>EMPLOYMENT</b> Listed separately in section 05</span>
+          <span><b>CLIENT ENGAGEMENTS</b> None represented in this portfolio</span>
+        </div>
+      </section>
+
+      <section class="lab-section section-wrap numbered-section" id="the-lab" aria-labelledby="lab-title">
+        <div class="focus-heading">
+          <div>
+            <p class="eyebrow section-kicker">04 / The Leverage Lab</p>
+            <h2 id="lab-title">Try all 23 tools.</h2>
+          </div>
+          <p class="focus-note">Search and filter the full collection. Inputs stay in your browser; the exercises are discussion aids, not compliance certification.</p>
+        </div>
+        <div class="filters" role="search">
+          <label class="sr-only" for="query">Search cases</label>
+          <input type="search" id="query" aria-label="Search cases" placeholder="Search by topic or case">
+          <label class="sr-only" for="track">Filter tools</label>
+          <select aria-label="Filter tools" id="track">
+            <option>All tools</option>
+            <option>Featured seven</option>
+            <option>Security</option>
+            <option>Governance</option>
+            <option>Monitoring</option>
+          </select>
+        </div>
+        <p id="tool-count" class="sr-only" aria-live="polite"></p>
+        <div id="grid" class="tool-grid" aria-label="Interactive tools"></div>
+        <dialog id="lab" aria-labelledby="tool-dialog-title">
+          <button type="button" class="dialog-close" id="close" aria-label="Close tool">Close <span aria-hidden="true">×</span></button>
+          <div id="content"></div>
+        </dialog>
+      </section>
+
+      <section class="builder section-wrap numbered-section" id="about" aria-labelledby="builder-title">
+        <p class="eyebrow section-kicker">05 / Meet the Builder</p>
+        <div class="builder-heading">
+          <h2 id="builder-title">Kam King.<br><span>Built from the ground up.</span></h2>
+          <p>Cybersecurity training, business education, state-agency operations, and a practical interest in how systems work—and where they don’t.</p>
+        </div>
+        <div class="builder-grid">
+          <div class="builder-block">
+            <p class="eyebrow">Professional experience</p>
+            <div class="experience-row">
+              <span class="experience-date">2026</span>
+              <div><h3>Mercor · AI Quality Reviewer / Writer</h3><p>Reviewed approximately 120 tasks over two weeks, applied rubrics to ambiguous cases, and earned Trusted reviewer status.</p></div>
+            </div>
+            <div class="experience-row">
+              <span class="experience-date">2018–2025</span>
+              <div><h3>State agency · Right of Way Specialist I / II</h3><p>Supported regulated workflows, built SQL reconciliation logic, and coordinated reporting across project managers and district coordinators.</p></div>
+            </div>
+            <div class="experience-row">
+              <span class="experience-date">2017–2018</span>
+              <div><h3>Experimac Atlanta · Computer Technician</h3><p>Diagnosed hardware and software issues and explained corrective actions to customers.</p></div>
+            </div>
+            <p class="operations-note">Earlier operations leadership: Assistant Manager at Zoe’s Kitchen; Operations Supervisor at John Paul.</p>
+          </div>
+          <div class="builder-block academic-block">
+            <p class="eyebrow">Academic projects / clearly labeled coursework</p>
+            <ul class="project-list">
+              <li><span>01</span> Ransomware incident response &amp; technical assessment <small>WGU capstone</small></li>
+              <li><span>02</span> Python security &amp; DNS incident automation <small>WGU</small></li>
+              <li><span>03</span> Secure application engineering <small>WGU</small></li>
+              <li><span>04</span> Vulnerability assessment &amp; control mapping <small>WGU</small></li>
+            </ul>
+            <p class="education-note">BS Cybersecurity and Information Assurance · MBA · BS Early Childhood &amp; Family and Consumer Sciences Education</p>
+            <a class="text-link" href="resume.html">See résumé, education, and credentials <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="founding-section numbered-section" id="founding" aria-labelledby="founding-title">
+        <div class="founding-content">
+          <p class="eyebrow section-kicker">06 / The Founding Three</p>
+          <h2 id="founding-title">One workflow.<br><span>Three pilot partners.</span></h2>
+          <p>Three businesses can explore one recurring workflow each: map the steps, find friction, and identify responsible opportunities for automation or security improvements.</p>
+          <a class="button button-light" href="pilot.html">Explore the application <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="founding-art" aria-hidden="true">
+          <svg viewBox="0 0 320 260" focusable="false">
+            <path d="M51 47h72v67H51zM198 47h72v67h-72zM124 147h72v67h-72z" fill="none" stroke="#c7f36a" stroke-width="2"/>
+            <path d="m123 80 38 38 37-38m-37 38v29" fill="none" stroke="#f5f4ed" stroke-width="2"/>
+            <circle cx="87" cy="80" r="17" fill="#f4784e"/>
+            <circle cx="234" cy="80" r="17" fill="#f2bf4a"/>
+            <circle cx="160" cy="180" r="17" fill="#8794ab"/>
+          </svg>
+          <span>3 / BUSINESS WORKFLOW PILOT</span>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap numbered-section" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow section-kicker">07 / Contact</p>
+        <div class="contact-heading">
+          <h2 id="contact-title">Let’s make it<br><span>go further.</span></h2>
+          <p>Choose the path that fits. The email form prepares a draft in your mail app; nothing is stored or sent by this site.</p>
+        </div>
+        <div class="contact-paths">
+          <a href="mailto:143@kamking.com?subject=Employment%20inquiry"><span>01 / Employment</span><strong>Hiring &amp; roles</strong><span aria-hidden="true">↗</span></a>
+          <a href="mailto:143@kamking.com?subject=Consulting%20inquiry"><span>02 / Consulting</span><strong>Workflow &amp; assurance</strong><span aria-hidden="true">↗</span></a>
+          <a href="mailto:143@kamking.com?subject=Project%20contribution"><span>03 / Contributions</span><strong>Build something together</strong><span aria-hidden="true">↗</span></a>
+          <a href="mailto:143@kamking.com?subject=Volunteer%20opportunity"><span>04 / Volunteer</span><strong>Community opportunities</strong><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-form-wrap">
+          <div>
+            <p class="eyebrow">A note to Kam</p>
+            <p>Share a little context and the form will prepare an email draft for you to review.</p>
+            <p class="privacy-note">Please don’t include passwords, private records, or customer data.</p>
+            <a href="https://linkedin.com/in/kamking">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+          <form id="contact-form" class="contact-form" method="post">
+            <label>Interested in
+              <select name="Opportunity">
+                <option>Employment</option>
+                <option>Consulting</option>
+                <option>Project contribution</option>
+                <option>Volunteer opportunity</option>
+              </select>
+            </label>
+            <label>Name<input required name="Name" maxlength="80"></label>
+            <label>Organization<input name="Organization" maxlength="90"></label>
+            <label>Reply email<input type="email" required name="Email" maxlength="100"></label>
+            <label>What do you need and when?<textarea required name="Details" maxlength="550"></textarea></label>
+            <button type="submit" class="button button-dark">Prepare email <span aria-hidden="true">↗</span></button>
+            <article hidden id="draft" class="draft" aria-live="polite"></article>
+          </form>
+        </div>
       </section>
     </main>
 
