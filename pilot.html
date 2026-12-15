@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ed">
+    <meta name="description" content="Apply for one of three BuildWithLeverage business workflow pilot spots.">
+    <title>The Founding Three — BuildWithLeverage</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html#top" aria-label="BuildWithLeverage, home">
+        <span class="mark" aria-hidden="true">B<span>+</span></span>
+        <span>BuildWithLeverage</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#expertise">Expertise</a>
+        <a href="index.html#the-lab">The Lab</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="nav-cta" href="resume.html">Resume <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="pilot-main">
+      <section class="pilot-hero" aria-labelledby="pilot-title">
+        <div class="pilot-intro">
+          <p class="eyebrow section-kicker">06 / The Founding Three</p>
+          <h1 id="pilot-title">One workflow.<br><span>Three pilot partners.</span></h1>
+          <p class="pilot-lede">I’m inviting three businesses to review one recurring process each. Think customer intake, invoice approvals, or a handoff that keeps getting lost in email.</p>
+          <a class="button button-dark" href="#application">Apply for a pilot <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="pilot-art" role="img" aria-label="Three connected geometric forms represent three workflow pilot partners">
+          <svg viewBox="0 0 320 260" aria-hidden="true" focusable="false">
+            <path d="M51 47h72v67H51zM198 47h72v67h-72zM124 147h72v67h-72z" fill="none" stroke="#171a17" stroke-width="2"/>
+            <path d="m123 80 38 38 37-38m-37 38v29" fill="none" stroke="#171a17" stroke-width="2"/>
+            <circle cx="87" cy="80" r="17" fill="#f4784e"/>
+            <circle cx="234" cy="80" r="17" fill="#f2bf4a"/>
+            <circle cx="160" cy="180" r="17" fill="#8794ab"/>
+          </svg>
+          <span>3 / BUSINESS WORKFLOW PILOT</span>
+        </div>
+      </section>
+
+      <section class="pilot-details" aria-label="Pilot details">
+        <div>
+          <p class="eyebrow">01 / What we’ll do</p>
+          <h2>Start with the real workflow.</h2>
+          <p>Walk through a redacted example with the process owner. Map the steps, pinpoint delays, and identify where automation could help—or introduce risk.</p>
+        </div>
+        <div>
+          <p class="eyebrow">02 / What you’ll receive</p>
+          <h2>A practical next step.</h2>
+          <p>A workflow map, three prioritized improvement opportunities, and a suggested measure of success, such as minutes per intake or repeat requests.</p>
+        </div>
+        <div>
+          <p class="eyebrow">03 / Before we begin</p>
+          <h2>Agree on scope first.</h2>
+          <p>We’ll agree on scope, timing, and any fees in writing. No system access is needed. A public case study would require separate permission. This is a workflow review, not a formal audit.</p>
+        </div>
+      </section>
+
+      <section class="pilot-application" id="application" aria-labelledby="application-title">
+        <div>
+          <p class="eyebrow section-kicker">Apply / 03 businesses</p>
+          <h2 id="application-title">Where does your workflow stall?</h2>
+          <p>Tell me who owns the process and what a better outcome would look like. The form prepares a message in your email app; it does not store or send your application.</p>
+          <p class="privacy-note">Please don’t include private records, passwords, customer details, or other sensitive information.</p>
+          <a href="mailto:143@kamking.com?subject=Founding%20Three%20pilot%20question">Ask a question first <span aria-hidden="true">↗</span></a>
+        </div>
+        <form id="contact-form" class="contact-form" method="post">
+          <input type="hidden" name="Opportunity" value="Business workflow pilot">
+          <label>Name<input required name="Name" maxlength="80"></label>
+          <label>Organization<input required name="Organization" maxlength="90"></label>
+          <label>Reply email<input type="email" required name="Email" maxlength="100"></label>
+          <label>Which workflow slows your team down? Who owns it, and what would success look like?<textarea required name="Details" maxlength="550"></textarea></label>
+          <button type="submit" class="button button-dark">Prepare application email <span aria-hidden="true">↗</span></button>
+          <article hidden id="draft" class="draft" aria-live="polite"></article>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html#top">
+        <span class="mark" aria-hidden="true">B<span>+</span></span>
+        <span>BuildWithLeverage</span>
+      </a>
+      <p>Made with intention. © 2026</p>
+      <a class="footer-link" href="index.html#contact">Contact <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
