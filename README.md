@@ -8,6 +8,6 @@ Open `index.html` in a browser, or serve this directory with any static file ser
 
 ## Publish with GitHub Pages
 
-This repository is named `BuildWithLeverage.github.io`, matching the GitHub account name, so it can be published as an account site. Enable Pages in **Settings → Pages** and choose the `main` branch and `/ (root)` as the source. The site URL is:
+The site URL is:
 
 `https://buildwithleverage.github.io/`
